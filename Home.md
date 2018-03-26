@@ -19,7 +19,7 @@ Para que o cabeia metasploit funcione é necessario que instale algumas dependen
 ![4](https://github.com/daltoncabeia/Cabeia-metasploit-automatico-/blob/master/Captura%20de%20ecra%CC%83%202018-03-26%2C%20a%CC%80s%2021.46.19.png)
 
 ### Criação do PAYLOAD
-
+![](https://github.com/daltoncabeia/Cabeia-metasploit-automatico-/blob/master/Captura%20de%20ecra%CC%83%202018-03-26%2C%20a%CC%80s%2021.46.19%202.png)
 
 
 
