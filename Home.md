@@ -10,6 +10,8 @@ Para que o cabeia metasploit funcione é necessario que instale algumas dependen
 
 [**Metasploit**]==>   https://www.metasploit.com/
 
+[**Instalar Ruby**]==> https://www.ruby-lang.org/en/documentation/installation/
+
 `git clone https://github.com/daltoncabeia/Cabeia-metasploit-automatico-`
 
 ## EXECUÇÃO DO CABEIA METASPLOIT
